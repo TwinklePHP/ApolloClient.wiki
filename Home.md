@@ -1,4 +1,4 @@
-Welcome to the ApolloClient wiki!
+注：客户端只支持 properties， 配置文件用 ini 文件保存。  
 
 # 安装
 
@@ -42,5 +42,8 @@ source /etc/profile
 --configDir 配置文件保存路径，如果指定了这个参数优先用它。不指定取上面的配置  
 
 # 获取配置
+
+```
 $config = new \twinkle\apollo\Config(getenv('APOLLO_CONF_DIR'), $appName, $application);
 $dbHost = $config['DB_HOST'];
+```
