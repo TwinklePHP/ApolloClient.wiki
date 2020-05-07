@@ -8,6 +8,8 @@ composer require twinkle/apollo-client
 
 # 配置
 
+根据使用场景选择对应的配置方式
+
 ```
 -- fpm
 env[ENV] = dev # 这是环境
@@ -28,6 +30,8 @@ export APOLLO_SERVER=http://127.0.0.1:8080
 export APOLLO_CONF_DIR=/data/www/apollo-config
 source /etc/profile
 ```
+
+此外也可以用过 define 定义如上同名常量来设定对应值
 
 # 启动客户端
 ```
