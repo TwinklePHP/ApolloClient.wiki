@@ -37,3 +37,6 @@ source /etc/profile
 --namespace 指定命名空间
 --configDir 配置文件保存路径，如果指定了这个参数优先用它。不指定取上面的配置
 
+# 获取配置
+$config = new \twinkle\apollo\Config(getenv('APOLLO_CONF_DIR'), $appName, $application);
+$dbHost = $config['DB_HOST'];
